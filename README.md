@@ -4,8 +4,7 @@
 
 ### A RISC (MIPS32-based) Processor Design & Performance Case Study
 
-Designed and analyzed end-to-end for a wearable fitness tracker —
-instruction set → datapath → memory hierarchy → address translation → pipeline performance.
+
 
 `RISC` · `MIPS32` · `5-Stage Pipeline` · `Direct-Mapped Cache` · `Paging` · `CIS131`
 
